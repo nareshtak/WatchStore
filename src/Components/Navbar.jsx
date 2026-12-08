@@ -30,10 +30,10 @@ function Navbar() {
 
         <nav id="navmenu" className="navmenu">
           <ul>
-            <li><a href="index.html" className="active">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="departments.html">Departments</a></li>
-            <li><a href="services.html">Services</a></li>
+            <li><a href="/" className="active">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/shop">Shop</a></li>
+            <li><a href="/features">Features</a></li>
             <li><a href="doctors.html">Doctors</a></li>
             <li className="dropdown"><a href="#"><span>More Pages</span> <i className="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
@@ -41,7 +41,7 @@ function Navbar() {
               <li><a href="service-details.html">Service Details</a></li>
               <li><a href="appointment.html">Appointment</a></li>
               <li><a href="testimonials.html">Testimonials</a></li>
-              <li><a href="faq.html">Frequently Asked Questions</a></li>
+              <li><a href="/faq">Frequently Asked Questions</a></li>
               <li><a href="gallery.html">Gallery</a></li>
               <li><a href="terms.html">Terms</a></li>
               <li><a href="privacy.html">Privacy</a></li>
@@ -65,7 +65,7 @@ function Navbar() {
                 <li><a href="#">Dropdown 4</a></li>
               </ul>
             </li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="/contactus">Contact Us</a></li>
           </ul>
           <i className="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
