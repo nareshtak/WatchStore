@@ -9,6 +9,7 @@ import FeaturesPage from './Pages/FeaturesPage'
 import FaqPage from './Pages/FaqPage'
 import ContactUsPage from './Pages/ContactUsPage'
 import ErrorPage from './Pages/ErrorPage'
+import PrivacyPolicyPage from './Pages/PrivacyPolicyPage'
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <Route path='/features' element={<FeaturesPage/>}></Route>
       <Route path='/faq' element={<FaqPage/>}></Route>
       <Route path='/contactus' element={<ContactUsPage/>}></Route>
+      <Route path='/privacypolicy' element={<PrivacyPolicyPage/>}></Route>
       <Route path='/*' element={<ErrorPage/>}></Route>
     </Routes>
     <Footer/>
